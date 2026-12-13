@@ -12,7 +12,7 @@
 
 ## 🎯 About Me
 
-<img align="right" src="assets/rubida.jpg" alt="Rubida Islam Oishe" width="300" />
+<img align="right" src="assets/rubida-sunset.jpg" alt="Rubida Islam Oishe" width="300" />
 
 ```javascript
 const rubida = {

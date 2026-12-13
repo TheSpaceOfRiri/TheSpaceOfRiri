@@ -12,9 +12,7 @@
 
 ## 🎯 About Me
 
-<table>
-<tr>
-<td width="58%" valign="top">
+<img align="right" src="assets/rubida.jpg" alt="Rubida Islam Oishe" width="300" />
 
 ```javascript
 const rubida = {
@@ -35,10 +33,10 @@ const rubida = {
   ],
 
   tech: {
-    backend:  ["Java", "Spring Boot", "MySQL", "PHP"],
-    frontend: ["JavaScript", "TypeScript", "HTML", "CSS", "Thymeleaf"],
+    backend: ["Java", "Spring Boot", "MySQL", "PHP"],
+    frontend: ["JavaScript", "TypeScript", "HTML", "CSS"],
     aiAndData: ["Python", "NumPy", "Gemini API"],
-    tools:    ["Git", "Firebase", "Vercel", "Figma"],
+    tools: ["Git", "Firebase", "Vercel", "Figma"],
   },
 
   funFact: "I turn photos into living animations 🌙",
@@ -49,26 +47,15 @@ const rubida = {
 
 ```javascript
 const portfolio = {
-  visit: "https://thespaceofriri.github.io/Portfolio/",
+  visit: "thespaceofriri.github.io/Portfolio",
   projects: ["MediTrack", "Haven Estates", "CampusCart", "lighthouse 🌙"],
   status: "Available for 2026 ✨",
 };
 ```
 
-<div align="center">
-
 [![Visit my portfolio](https://img.shields.io/badge/🌐_Visit_my_portfolio-7DB4FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://thespaceofriri.github.io/Portfolio/)
 
-</div>
-
-</td>
-<td width="42%" valign="top">
-
-<img src="assets/rubida.jpg" alt="Rubida Islam Oishe" width="100%" />
-
-</td>
-</tr>
-</table>
+<br clear="both" />
 
 ## 🤝 Connect With Me
 

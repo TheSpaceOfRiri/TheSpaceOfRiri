@@ -50,7 +50,7 @@ const rubida = {
 </td>
 <td width="42%" valign="top">
 
-<img src="assets/cinematic-hero.jpg" alt="Rubida — cinematic illustration" width="100%" />
+<img src="assets/rubida.jpg" alt="Rubida Islam Oishe" width="100%" />
 
 <div align="center">
 
